@@ -34,7 +34,7 @@ const skillsCSS = `
 `;
 
 const skills = [
-  { id: 1, title: 'Web3 & Crypto Writing', desc: 'Translating complex blockchain concepts into readable narratives.', icon: <Bitcoin size={24} />, iconBg: 'rgba(249, 115, 22, 0.1)', iconColor: '#f97316' },
+  { id: 1, title: 'Web3, Crypto & Fintech Writing', desc: 'Translating complex blockchain and fintech concepts into readable narratives.', icon: <Bitcoin size={24} />, iconBg: 'rgba(249, 115, 22, 0.1)', iconColor: '#f97316' },
   { id: 2, title: 'Storytelling & Copywriting', desc: 'Crafting compelling copies that convert and engage audiences.', icon: <NotebookPen size={24} />, iconBg: 'rgba(59, 130, 246, 0.1)', iconColor: '#3b82f6' },
   { id: 3, title: 'Video Content Creation', desc: 'Producing high-impact visual content for digital platforms.', icon: <Video size={24} />, iconBg: 'rgba(168, 85, 247, 0.1)', iconColor: '#a855f7' },
   { id: 4, title: 'Product Marketing & Research', desc: 'Testing products, analysing user experiences, and developing strategies to bring products to market.', icon: <TrendingUp size={24} />, iconBg: 'rgba(244, 63, 94, 0.1)', iconColor: '#f43f5e' },
