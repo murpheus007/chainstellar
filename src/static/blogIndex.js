@@ -5,7 +5,7 @@ export const blogPosts = [
     "title": "XPEND, WON'T LEAVE YOU ON READ.",
     "description": "The most productive thing you can do on WhatsApp right now: Payments, Invoicing, and Rewards, powered by Solana",
     "platform": "Substack",
-    "image": "/images/blog/xpend-won-t-leave-you-on-read.png",
+    "image": "/images/blog/xpend-won-t-leave-you-on-read.avif",
     "publishedDate": "2026-06-12"
   },
   {
@@ -21,7 +21,7 @@ export const blogPosts = [
     "title": "The Death of Selling",
     "description": "A Case for Busha SOL-backed Loans, and Why Selling Your SOL is the Most Expensive Thing You Can Do",
     "platform": "Substack",
-    "image": "/images/blog/the-death-of-selling.jpeg",
+    "image": "/images/blog/the-death-of-selling.avif",
     "publishedDate": "2026-06-12"
   },
   {
@@ -29,7 +29,7 @@ export const blogPosts = [
     "title": "Nigerians Are Unstable",
     "description": "How Finna leverages Solana to solve the digital dollar underutilization in Africa’s largest economy.",
     "platform": "Substack",
-    "image": "/images/blog/nigerians-are-unstable.png",
+    "image": "/images/blog/nigerians-are-unstable.avif",
     "publishedDate": "2026-06-12"
   },
   {
@@ -53,7 +53,7 @@ export const blogPosts = [
     "title": "The Anatomy of a “Good” Stablecoin",
     "description": "A breakdown of competing interests — from users to issuers — and how they influence what ‘good’ really means.",
     "platform": "Medium",
-    "image": "/stablecoin.jpg",
+    "image": "/stablecoin.avif",
     "publishedDate": "2025-06-28"
   },
   {

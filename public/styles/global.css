@@ -1,0 +1,196 @@
+.bw-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s, opacity 0.6s;
+}
+.bw-card:hover {
+  border-color: #155dfc;
+  box-shadow: 0 8px 32px rgba(21,93,252,0.08);
+  transform: translateY(-2px);
+}
+.bw-img-wrap {
+  position: relative;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+.bw-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bw-card:hover .bw-img {
+  transform: scale(1.05);
+}
+.bw-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.bw-tag {
+  display: inline-flex;
+  align-self: flex-start;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: 'Space Mono', monospace;
+  color: #155dfc;
+  background: rgba(21,93,252,0.06);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.bw-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.25;
+  margin: 0;
+  transition: color 0.2s;
+}
+.bw-card:hover .bw-title {
+  color: #155dfc;
+}
+.bw-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+.bw-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #155dfc;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  margin-top: auto;
+}
+.bw-link:hover {
+  opacity: 0.8;
+}
+.bw-link svg {
+  transition: transform 0.2s;
+}
+.bw-link:hover svg {
+  transform: translate(2px, -2px);
+}
+.bw-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 768px) {
+  .bw-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .bw-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+.bw-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+.bw-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.bw-page-btn:hover:not(:disabled) {
+  border-color: #155dfc;
+  color: #155dfc;
+  background: rgba(21,93,252,0.04);
+}
+.bw-page-btn.active {
+  background: #155dfc;
+  border-color: #155dfc;
+  color: #fff;
+}
+.bw-page-btn.active:hover {
+  background: #155dfc;
+  border-color: #155dfc;
+  color: #fff;
+}
+.bw-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.bw-page-dots {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+.dark .bw-card {
+  border-color: rgba(255,255,255,0.1);
+}
+.dark .bw-card:hover {
+  border-color: rgba(21,93,252,0.5);
+  box-shadow: 0 8px 40px rgba(21,93,252,0.15);
+}
+
+/* Global floating blob */
+.global-blob {
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(21, 93, 252, 0.08) 0%, transparent 70%);
+  transition: top 4s ease-in-out, left 4s ease-in-out;
+}
+.dark .global-blob {
+  background: radial-gradient(circle, rgba(21, 93, 252, 0.18) 0%, transparent 70%);
+}
+
+/* Scroll-triggered card animation */
+.bw-card {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out, border-color 0.3s, box-shadow 0.3s;
+}
+.bw-card.bw-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* On desktop, also apply hover-like border when visible */
+@media (min-width: 768px) {
+  .bw-card.bw-visible:hover {
+    border-color: #155dfc;
+    box-shadow: 0 8px 32px rgba(21, 93, 252, 0.08);
+    transform: translateY(-2px);
+  }
+}
+/* On mobile, show the blue border when scrolled into view */
+@media (max-width: 767px) {
+  .bw-card.bw-visible {
+    border-color: rgba(21, 93, 252, 0.25);
+    box-shadow: 0 4px 16px rgba(21, 93, 252, 0.06);
+  }
+}

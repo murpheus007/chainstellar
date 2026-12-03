@@ -84,7 +84,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
    content={description} />
 <meta
    property="og:image"
-   content={ogImage ? new URL(ogImage, Astro.site) : new URL('/preview.png?v=1', Astro.site)} />
+   content={ogImage ? new URL(ogImage, Astro.site) : new URL('/preview.avif?v=1', Astro.site)} />
 <meta
    property="og:url"
    content={canonicalURL} />
@@ -107,7 +107,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
    content={description} />
 <meta
    name="twitter:image"
-   content={ogImage ? new URL(ogImage, Astro.site) : new URL('/preview.png?v=1', Astro.site)} />
+   content={ogImage ? new URL(ogImage, Astro.site) : new URL('/preview.avif?v=1', Astro.site)} />
 <meta name="twitter:site" content={twitterSite} />
 <meta name="twitter:creator" content={twitterCreator} />
 <meta

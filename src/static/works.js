@@ -5,7 +5,7 @@ export const works = [
       description:
           'The most productive thing you can do on WhatsApp right now: Payments, Invoicing, and Rewards, powered by Solana',
       link: 'https://chainstellar.substack.com/p/xpend-wont-leave-you-on-read',
-      image: '/xpend.jpg',
+      image: '/xpend.avif',
     },
    {
       id: 1,
@@ -13,7 +13,7 @@ export const works = [
       description:
          'The Case for Xara’s Text-Based Financial Services and Why a Solana Integration Is Crucial',
       link: 'https://chainstellar.substack.com/when-money-talks-for-real',
-      image: '/xara.jpg',
+      image: '/xara.avif',
    },
    {
       id: 2,
@@ -21,7 +21,7 @@ export const works = [
       description:
          'A Case for Busha SOL-backed Loans, and Why Selling Your SOL is the Most Expensive Thing You Can Do',
       link: 'https://abdulmutalibsulaiman.substack.com/p/the-death-of-selling',
-      image: '/busha.jpg',
+      image: '/busha.avif',
    },
    {
       id: 3,
@@ -29,7 +29,7 @@ export const works = [
       description:
          'How Finna leverages Solana to solve the digital dollar underutilization in Africa’s largest economy.',
       link: 'https://abdulmutalibsulaiman.substack.com/p/nigerians-are-unstable',
-      image: '/nigerians-unstable.jpg',
+      image: '/nigerians-unstable.avif',
    },
    {
       id: 4,
@@ -53,7 +53,7 @@ export const works = [
       description:
          'A breakdown of competing interests — from users to issuers — and how they influence what ‘good’ really means.',
       link: 'https://medium.com/@linchpinremainstheboss/the-anatomy-of-a-good-stablecoin-9cff82cb7e9b',
-      image: '/stablecoin.jpg',
+      image: '/stablecoin.avif',
    },
    {
       id: 7,
@@ -77,7 +77,7 @@ export const works = [
       description:
          '@0xJoshyy\u2019s denied $900k airdrop loss highlights @RumppleLabs\u2019 $23.76M TVL solution for instant point liquidity.',
       link: 'https://x.com/chainstellar/status/1931430685731926190',
-      image: '/rumple-labs.jpg',
+      image: '/rumple-labs.avif',
       threadLinks: [
          'https://x.com/chainstellar/status/1931430685731926190',
          'https://x.com/chainstellar/status/1931430691171901907',
@@ -109,7 +109,7 @@ export const works = [
       description:
          'MAIN AI DEX leverages AI to revolutionize DeFi profitability, mirroring ChatGPT’s 2025 image generation surge.',
       link: 'https://x.com/chainstellar/status/1921269518560604193',
-      image: '/main-ai-dex.jpg',
+      image: '/main-ai-dex.avif',
    },
    {
       id: 13,
@@ -141,7 +141,7 @@ export const works = [
       description:
          'Announces the successful Token Generation Event (TGE) for $STB on May 22, 2025, with trading now live and opportunities for airdrops.',
       link: 'https://x.com/chainstellar/status/1926633157119377544',
-      image: '/stabble.jpg',
+      image: '/stabble.avif',
    },
    {
       id: 17,
@@ -157,7 +157,7 @@ export const works = [
       description:
          "Discusses PYUSD's launch, institutional challenges with stablecoins, and USDG's introduction to bridge gaps, timed with recent regulatory and technological advancements.",
       link: 'https://x.com/chainstellar/status/1935798902319681849',
-      image: '/usdg.jpg',
+      image: '/usdg.avif',
    },
      {
        id: 19,
@@ -165,6 +165,6 @@ export const works = [
        description:
            'Token Mill aims to counter scam-heavy platforms like @pumpdotfun with transparent Solana/Avalanche trading.',
        link: 'https://x.com/chainstellar/status/1858739488698048724',
-       image: '/token-mill.jpg',
+       image: '/token-mill.avif',
      },
 ];
