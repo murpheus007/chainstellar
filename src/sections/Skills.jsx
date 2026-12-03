@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Bitcoin, NotebookPen, Video, Laptop, ChartPie, Users } from 'lucide-react';
+import { Bitcoin, NotebookPen, Video, ChartPie, Users, TrendingUp } from 'lucide-react';
 
 const skillsCSS = `
 .skills-card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:16px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
@@ -37,7 +37,7 @@ const skills = [
   { id: 1, title: 'Web3 & Crypto Writing', desc: 'Translating complex blockchain concepts into readable narratives.', icon: <Bitcoin size={24} />, iconBg: 'rgba(249, 115, 22, 0.1)', iconColor: '#f97316' },
   { id: 2, title: 'Storytelling & Copywriting', desc: 'Crafting compelling copies that convert and engage audiences.', icon: <NotebookPen size={24} />, iconBg: 'rgba(59, 130, 246, 0.1)', iconColor: '#3b82f6' },
   { id: 3, title: 'Video Content Creation', desc: 'Producing high-impact visual content for digital platforms.', icon: <Video size={24} />, iconBg: 'rgba(168, 85, 247, 0.1)', iconColor: '#a855f7' },
-  { id: 4, title: 'Basic HTML & CSS', desc: 'Building and styling modern web interfaces with precision.', icon: <Laptop size={24} />, iconBg: 'rgba(16, 185, 129, 0.1)', iconColor: '#10b981' },
+  { id: 4, title: 'Product Marketing & Research', desc: 'Testing products, analysing user experiences, and developing strategies to bring products to market.', icon: <TrendingUp size={24} />, iconBg: 'rgba(244, 63, 94, 0.1)', iconColor: '#f43f5e' },
   { id: 5, title: 'Content Strategy', desc: 'Planning and executing long-term content roadmaps for startups.', icon: <ChartPie size={24} />, iconBg: 'rgba(245, 158, 11, 0.1)', iconColor: '#f59e0b' },
   { id: 6, title: 'Community Management', desc: 'Fostering growth and engagement in Web3 communities.', icon: <Users size={24} />, iconBg: 'rgba(244, 63, 94, 0.1)', iconColor: '#f43f5e' },
 ];
