@@ -156,7 +156,7 @@ function Navbar() {
                      onClick={() => setIsOpen(false)}
                   />
                    <MenuLink 
-                      href='https://drive.google.com/file/d/1aS_cs9KDIP743fLyiBz84AthKEAvo0Jn/view'
+                      href='https://drive.google.com/file/d/1McPov_iOb7-UQLOq0cTEg8quCzl2IE4v/view'
                       icon={<FileText size={20} />}
                       label='Curriculum Vitae'
                       desc='My professional journey'
@@ -177,7 +177,7 @@ function Navbar() {
                      <p className='text-[10px] font-bold tracking-[0.2em] text-text-muted uppercase mb-6'>Let's Connect</p>
                      <div className='flex gap-4'>
                         <SocialIcon href='https://x.com/chainstellar' icon={<Twitter size={20} />} />
-                        <SocialIcon href='https://www.linkedin.com/in/damian-d-chidera-39b18b214' icon={<Linkedin size={20} />} />
+                        <SocialIcon href='https://www.linkedin.com/in/damian-d-c-03362b448' icon={<Linkedin size={20} />} />
                      </div>
                   </div>
                </div>
