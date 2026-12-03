@@ -3,7 +3,7 @@ export const works = [
     id: 0,
     title: 'Beyond The Walls',
     description:
-        'Exploring the boundaries of blockchain innovation and what lies beyond the current limitations of Web3 infrastructure.',
+        'The Case for Private Blockchain Transactions',
     link: 'https://chainstellar.substack.com/p/beyond-the-walls',
     image: '/beyond-the-walls.avif',
   },
