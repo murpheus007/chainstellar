@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Sparkles, Calendar, Send, MousePointer2 } from 'lucide-react';
 import styles from './Hero.module.css';
 
-const headingWords = ['Writer', 'Researcher', 'Storyteller', 'Swiss Army Knife', 'Creative', 'Marketer'];
+const headingWords = ['Writer', 'Researcher', 'Storyteller', 'Swiss Army Knife', 'Creative', '&', 'Marketer'];
 
 function Hero() {
    const [imageRotate, setImageRotate] = useState(2);
@@ -119,14 +119,19 @@ function Hero() {
                         <motion.span
                            animate={activeWord === 4 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                           className={styles.headingWord}
+                           className={`${styles.headingWord} ${styles.brandBlue}`}
                         >Creative</motion.span>{' '}
                         <motion.span
                            animate={activeWord === 5 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                           className={`${styles.headingWord} ${styles.brandDark}`}
+                           className={`${styles.headingWord} ${styles.brandBlue}`}
+                        >&</motion.span>{' '}
+                        <motion.span
+                           animate={activeWord === 6 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
+                           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                           className={`${styles.headingWord} ${styles.brandBlue}`}
                         >Marketer</motion.span>
-                     </span>
+                      </span>
                   </h1>
 
                   <p className={styles.description}>
