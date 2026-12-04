@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Sparkles, Calendar, Send, MousePointer2 } from 'lucide-react';
 import styles from './Hero.module.css';
 
-const headingWords = ['Creative', 'Writer', '&', 'Technical', 'Analyst'];
+const headingWords = ['Writer', 'Researcher', 'Storyteller', 'Swiss Army Knife', 'Creative', 'Marketer'];
 
 function Hero() {
    const [imageRotate, setImageRotate] = useState(2);
@@ -94,12 +94,12 @@ function Hero() {
                            animate={activeWord === 0 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                            className={styles.headingWord}
-                        >Creative</motion.span>{' '}
+                        >Writer</motion.span>{' '}
                         <motion.span
                            animate={activeWord === 1 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                            className={`${styles.headingWord} ${styles.brandBlue}`}
-                        >Writer</motion.span>
+                        >Researcher</motion.span>
                      </span>
                      <br />
                      <span className={styles.headingWord}>
@@ -107,17 +107,25 @@ function Hero() {
                            animate={activeWord === 2 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                            className={styles.headingWord}
-                        >&</motion.span>{' '}
+                        >Storyteller</motion.span>{' '}
                         <motion.span
                            animate={activeWord === 3 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                           className={`${styles.headingWord} ${styles.brandDark}`}
-                        >Technical</motion.span>{' '}
+                           className={`${styles.headingWord} ${styles.brandBlue}`}
+                        >Swiss Army Knife</motion.span>
+                     </span>
+                     <br />
+                     <span className={styles.headingWord}>
                         <motion.span
                            animate={activeWord === 4 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                           className={styles.headingWord}
+                        >Creative</motion.span>{' '}
+                        <motion.span
+                           animate={activeWord === 5 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
+                           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                            className={`${styles.headingWord} ${styles.brandDark}`}
-                        >Analyst</motion.span>
+                        >Marketer</motion.span>
                      </span>
                   </h1>
 
