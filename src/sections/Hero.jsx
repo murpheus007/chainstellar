@@ -129,7 +129,7 @@ function Hero() {
                         <motion.span
                            animate={activeWord === 6 ? { scale: [1, 1.15, 1] } : { scale: 1 }}
                            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                           className={`${styles.headingWord} ${styles.brandBlue}`}
+                           className={styles.headingWord}
                         >Marketer</motion.span>
                       </span>
                   </h1>
