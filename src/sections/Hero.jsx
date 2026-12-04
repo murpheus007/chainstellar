@@ -130,7 +130,7 @@ function Hero() {
                   </h1>
 
                   <p className={styles.description}>
-                     Meet <span className={styles.brandUnderline}>Damian D. Chidera</span> (<span className={styles.brandUnderline}>Chainstellar</span>), Writer, Researcher, Storyteller, Swiss Army Knife Creative, Marketer, with a strong enthusiasm for blockchain and its evolving ecosystem.
+                     Meet <span className={styles.brandUnderline}>Damian D. Chidera</span> (<span className={styles.brandUnderline}>Chainstellar</span>), a full-stack creative, writer, researcher, storyteller, product tester, analyst and marketer, with a strong enthusiasm for blockchain and its evolving ecosystem.
                   </p>
 
                   <div className={styles.ctaGroup}>
